@@ -1,0 +1,3 @@
+# Strobe-Library
+## This wiki page is under construction....
+Here you'll find information about the code, the hardware and build, uses for this device, possible modifications as well as present implementation, and future plans for this project.
